@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Shopify Plus for Optibac: indicative costs, a business case you can adjust line by line, and how Shopify answers the problems with the current set-up.">
+<title>Shopify Plus x Optibac: commercials and business case</title>
+<style>
+  :root {
+    --navy: #0d2b4a;
+    --blue: #00497a;
+    --blue-soft: #2c74a6;
+    --gold: #c6a15b;
+    --gold-dark: #8a6a24;
+    --ink: #1d2733;
+    --grey: #5c6670;
+    --line: #dde4ec;
+    --bg: #f5f7fa;
+    --tint: #eef7fd;
+    --card: #ffffff;
+    --good: #1a7f37;
+    --bad: #a3271f;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "Effra", "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.5; font-size: 14.5px; }
+  .page { max-width: 880px; margin: 0 auto; padding: 0 28px 48px; }
+
+  header { background: var(--navy); color: #fff; padding: 36px 28px 30px; border-bottom: 6px solid var(--gold); }
+  .header-inner { max-width: 880px; margin: 0 auto; }
+  .eyebrow { color: var(--gold); font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px; }
+  header h1 { font-size: 28px; font-weight: 800; line-height: 1.18; }
+  header p.sub { margin-top: 10px; color: #cdd8e3; font-size: 14px; max-width: 720px; }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 24px; }
+  .kpi { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.16); border-radius: 10px; padding: 14px 16px; }
+  .kpi .label { font-size: 11px; color: #aebccb; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; }
+  .kpi .value { font-size: 20px; font-weight: 800; margin-top: 4px; color: #fff; white-space: nowrap; }
+  .kpi .value.gold { color: #e3c583; }
+  .kpi .note { font-size: 11.5px; color: #9fb0c1; margin-top: 4px; }
+
+  h2 { font-size: 19px; font-weight: 800; margin: 40px 0 6px; color: var(--navy); }
+  h2 .rule { display: block; width: 44px; height: 4px; background: var(--gold); margin-top: 8px; border-radius: 2px; }
+  h3 { font-size: 14.5px; font-weight: 800; margin: 24px 0 8px; color: var(--navy); }
+  .section-intro { color: var(--grey); font-size: 13.5px; margin: 10px 0 18px; max-width: 760px; }
+
+  table.pricing { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  table.pricing th, table.pricing td { text-align: left; padding: 11px 13px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.pricing th { background: var(--navy); color: #fff; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; border-bottom: none; font-weight: 700; }
+  table.pricing tr:last-child td { border-bottom: none; }
+  td.item { font-weight: 700; width: 25%; }
+  td.price { font-weight: 800; white-space: nowrap; width: 22%; color: var(--navy); }
+  td.price small { display: block; font-weight: 500; color: var(--grey); font-size: 11.5px; white-space: normal; margin-top: 2px; }
+  td.note { color: #36414d; font-size: 13px; }
+  .included { color: var(--good); font-weight: 800; }
+
+  /* cost table */
+  table.costs td, table.costs th { padding: 8px 11px; font-size: 13px; }
+  table.costs td.sup { width: 34%; }
+  table.costs td.sup strong { display: block; color: var(--navy); }
+  table.costs td.sup span { color: var(--grey); font-size: 12px; }
+  table.costs td.num, table.costs th.num { text-align: right; white-space: nowrap; width: 13%; font-weight: 700; }
+  table.costs td.shop { width: 21%; text-align: right; white-space: nowrap; font-weight: 800; color: var(--navy); }
+  table.costs td.shop label { font-weight: 500; font-size: 11.5px; color: var(--grey); margin-right: 8px; cursor: pointer; }
+  table.costs td.shop input[type=checkbox] { accent-color: var(--blue); vertical-align: -2px; margin-right: 3px; }
+  table.costs td.shop input[type=number] { width: 78px; font: inherit; font-weight: 800; color: var(--navy); text-align: right; padding: 3px 5px; border: 1px solid var(--line); border-radius: 5px; }
+  table.costs td.why { color: #36414d; font-size: 12px; }
+  table.costs tr.group td { background: var(--tint); font-weight: 800; color: var(--blue); font-size: 11px; text-transform: uppercase; letter-spacing: 0.07em; padding: 6px 11px; }
+  table.costs tr.total td { background: #e9eef4; font-weight: 800; color: var(--navy); font-size: 13.5px; }
+  table.costs tr.off td.sup strong, table.costs tr.off td.num { color: #8b949e; }
+  table.fees th, table.fees td { padding: 9px 12px; font-size: 13px; }
+  table.fees .num { text-align: right; white-space: nowrap; font-weight: 700; }
+  table.fees td strong { display: block; color: var(--navy); }
+  table.fees td span { color: var(--grey); font-size: 12px; }
+  table.fees tr.total td { background: #e9eef4; font-weight: 800; color: var(--navy); }
+  .pos { color: var(--good); }
+  .neg { color: var(--bad); }
+
+  .callout { margin-top: 14px; background: var(--tint); border: 1px solid var(--blue-soft); border-left: 6px solid var(--blue); border-radius: 8px; padding: 14px 16px; font-size: 13.5px; }
+  .callout strong { color: var(--blue); }
+  .callout.gold { background: #fbf6ea; border-color: var(--gold); }
+  .callout.gold strong { color: var(--gold-dark); }
+  .fineprint { margin-top: 12px; color: var(--grey); font-size: 11.5px; }
+  ul.fine { margin: 8px 0 0 18px; color: var(--grey); font-size: 12px; }
+  ul.fine li { margin-bottom: 5px; }
+
+  .model { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 14px; }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+  .panel h3 { margin-top: 0; }
+  .field { margin-bottom: 12px; }
+  .field label { display: flex; justify-content: space-between; gap: 10px; font-size: 12.5px; font-weight: 600; }
+  .field label output { font-weight: 800; color: var(--blue); white-space: nowrap; }
+  .field input[type=range] { width: 100%; margin-top: 6px; accent-color: var(--blue); }
+  .field small { display: block; color: var(--grey); font-size: 11px; margin-top: 2px; }
+  .group-title { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--grey); font-weight: 700; margin: 14px 0 8px; }
+  .row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 13.5px; gap: 10px; }
+  .row:last-child { border-bottom: none; }
+  .row span:last-child { font-weight: 800; white-space: nowrap; }
+
+  .result { margin-top: 18px; background: var(--navy); color: #fff; border-radius: 10px; padding: 20px 22px; break-inside: avoid; }
+  .result h3 { color: #fff; margin: 0 0 12px; }
+  .result .big { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .result .tile { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.16); border-radius: 8px; padding: 12px 14px; }
+  .result .tile .l { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.07em; color: #aebccb; font-weight: 700; }
+  .result .tile .v { font-size: 22px; font-weight: 800; margin-top: 3px; color: #e3c583; white-space: nowrap; }
+  .result .tile .s { font-size: 11.5px; color: #c3d0dd; margin-top: 3px; }
+  table.years { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 13px; }
+  table.years th, table.years td { padding: 8px 10px; text-align: right; border-bottom: 1px solid rgba(255,255,255,0.14); white-space: nowrap; }
+  table.years th { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.07em; color: #aebccb; }
+  table.years th:first-child, table.years td:first-child { text-align: left; white-space: normal; }
+  table.years td .assume { display: block; font-size: 11.5px; color: #aebccb; margin-top: 2px; }
+  table.years tr.sum td { font-weight: 800; color: #e3c583; border-bottom: none; }
+  .result .alone { margin-top: 12px; font-size: 13px; color: #d5dfe9; }
+  .result .alone strong { color: #fff; }
+
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 18px; }
+  .cards .card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; break-inside: avoid; }
+  .card h3 { font-size: 14.5px; margin: 0 0 6px; }
+  .card h3 span.num { color: var(--gold-dark); margin-right: 6px; font-weight: 800; }
+  .card p { font-size: 13px; color: #36414d; }
+  .card p.pain { font-size: 12px; color: var(--bad); font-weight: 700; margin-bottom: 6px; }
+  .card p.tag { margin-top: 8px; font-size: 11.5px; color: var(--grey); }
+  .card p.tag strong { color: var(--navy); }
+
+  ul.sources { margin: 12px 0 0 18px; font-size: 12px; color: var(--grey); }
+  ul.sources li { margin-bottom: 4px; }
+  a { color: var(--blue); }
+
+  footer { margin-top: 44px; padding-top: 16px; border-top: 2px solid var(--line); font-size: 12.5px; color: var(--grey); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  footer strong { color: var(--ink); }
+  .print-btn { position: fixed; right: 22px; bottom: 22px; background: var(--blue); color: #fff; border: none; font-weight: 800; font-size: 13.5px; padding: 12px 20px; border-radius: 999px; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,0.25); font-family: inherit; }
+  .print-btn:hover { background: var(--navy); }
+
+  @media (max-width: 720px) { .cards, .model { grid-template-columns: 1fr; } .kpis, .result .big { grid-template-columns: 1fr 1fr; } td.item, td.price { width: auto; } .tablewrap { overflow-x: auto; } }
+  @page { size: A4; margin: 14mm 12mm; }
+  @media print {
+    body { background: #fff; font-size: 12px; }
+    .print-btn { display: none; }
+    header { padding: 24px 0 20px; }
+    .page { padding: 0; max-width: none; }
+    .header-inner { max-width: none; padding: 0 4px; }
+    .kpi .value { font-size: 17px; }
+    h2 { margin-top: 24px; }
+    table.pricing th, table.pricing td { padding: 7px 9px; }
+    .card p, td.note { font-size: 11.5px; }
+    input[type=range] { display: none; }
+    a { color: inherit; text-decoration: none; }
+    .page-break { break-before: page; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="eyebrow">Prepared for Optibac (Wren Laboratories) · December 2026 · Confidential</div>
+    <h1>Shopify Plus for Optibac: the costs, the business case and the reasons to move</h1>
+    <p class="sub">Indicative Shopify costs, a business case built on your own figures that your leadership team can adjust line by line, and how Shopify answers the problems you described on our previous calls.</p>
+    <div class="kpis">
+      <div class="kpi"><div class="label">Shopify Plus</div><div class="value">£1,800 / mo</div><div class="note">3-year term, billed monthly</div></div>
+      <div class="kpi"><div class="label">Card token migration</div><div class="value">£12k to £23k</div><div class="note">One-off, Shopify Professional Services</div></div>
+      <div class="kpi"><div class="label">Platform cost today</div><div class="value">£10,757 / mo</div><div class="note">Your figures, excluding payment fees</div></div>
+      <div class="kpi"><div class="label">Platform cost on Shopify</div><div class="value gold"><span id="k_shop">£6,665</span> / mo</div><div class="note">Like for like, on the starting assumptions in section 3</div></div>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+
+  <h2>1. Shopify indicative commercials<span class="rule"></span></h2>
+  <p class="section-intro">What Optibac would pay Shopify. The agency's build and migration cost is separate and sits in the business case in section 3.</p>
+
+  <table class="pricing">
+    <thead><tr><th>Component</th><th>Cost</th><th>What it covers</th></tr></thead>
+    <tbody>
+      <tr><td class="item">Shopify Plus subscription</td><td class="price">£1,800 / month<small>3-year term, billed monthly</small></td><td class="note">The platform: storefront, content, checkout, hosting, security and upgrades, with unlimited staff accounts and priority support. Plus is charged at £1,800 a month, or 0.35% of that month's website sales if that is higher. At around £2M a year the minimum applies; the percentage only takes over above about £6.2M a year.</td></tr>
+      <tr><td class="item">Card token migration</td><td class="price">£12,000 to £23,000<small>one-off</small></td><td class="note">Shopify Professional Services moves your subscribers' saved card details from Worldpay into Shopify Payments, so card subscribers do not have to re-enter them. Credit and debit cards only. The final figure depends on the number of cards, the card types and the export from Worldpay, and is confirmed after a short discovery in early 2027.</td></tr>
+      <tr><td class="item">PayPal subscribers</td><td class="price">No Shopify fee</td><td class="note">Moved by your agency or Ordergroove using the PayPal billing agreement IDs, with the same PayPal business account connected to Shopify. Not part of the Professional Services work.</td></tr>
+      <tr><td class="item">Shopify B2B</td><td class="price"><span class="included">Included</span></td><td class="note">Trade ordering for independent retailers and pharmacies, with agreed prices from the same catalogue. Available when you are ready for it; trade orders are charged at 0.18%, not 0.35%, if the percentage ever applies.</td></tr>
+      <tr><td class="item">International selling</td><td class="price"><span class="included">Included</span></td><td class="note">A multi-entity set-up: your US entity, and later your EU entity, can each sell and be paid locally from the same store, with their own currency, prices and content. Up to nine additional stores are included under the same agreement if a local team, such as Vietnam, needs its own.</td></tr>
+    </tbody>
+  </table>
+  <p class="fineprint">Published UK Shopify Plus pricing, shopify.com/uk/pricing, December 2026, 3-year term, ex VAT. The Professional Services estimate is the US$16,000 to $30,000 range shared with you on 26 November, converted at an exchange rate of 1.30. It was quoted in US dollars, so the sterling figure is indicative. The 0.35% and 0.18% rates are confirmed in the Plus agreement.</p>
+
+  <h2>2. Shopify Payments: standard Plus card rates<span class="rule"></span></h2>
+  <p class="section-intro">Card processing built into Shopify. No monthly fees, no minimums, no set-up fee and no contract.</p>
+
+  <table class="pricing">
+    <thead><tr><th>Component</th><th>Rate</th><th>What it covers</th></tr></thead>
+    <tbody>
+      <tr><td class="item">UK cards, online</td><td class="price">1.3% + 25p<small>per transaction</small></td><td class="note">UK-issued Visa and Mastercard, debit or credit. One rate that includes the card scheme and bank charges, with no separate gateway fee.</td></tr>
+      <tr><td class="item">International and Amex cards</td><td class="price">2.3% + 25p<small>per transaction</small></td><td class="note">American Express and cards issued outside the UK.</td></tr>
+      <tr><td class="item">Shop Pay, Apple Pay, Google Pay</td><td class="price"><span class="included">Included</span></td><td class="note">Charged at the card rate above. All three work for one-off orders and for new subscriptions from the first day.</td></tr>
+      <tr><td class="item">Subscription renewals</td><td class="price">Same card rates</td><td class="note">Renewals are charged to the saved card through Shopify Payments. Worldpay cannot process subscriptions on Shopify, which is why the card details are migrated.</td></tr>
+      <tr><td class="item">PayPal</td><td class="price">Alongside</td><td class="note">Continues at your PayPal rate, for one-off orders and subscriptions. With Shopify Payments as your card provider, Shopify charges no additional fee on PayPal orders.</td></tr>
+      <tr><td class="item">Payouts and disputes</td><td class="price">GBP, 3 business days</td><td class="note">Paid to your UK bank account and matched to orders in the Shopify admin. Chargebacks £10, refunded if you win.</td></tr>
+    </tbody>
+  </table>
+  <p class="fineprint">Standard UK Shopify Payments rates on Shopify Plus, shopify.com/uk/pricing, December 2026. Card fees are not returned on refunds. All figures ex VAT.</p>
+
+  <h3>How this compares with the card fees you pay today</h3>
+  <p class="section-intro" style="margin-top:4px;">An estimate, shown separately. It is not part of the platform costs in section 3 and is not included in the business case result.</p>
+  <table class="pricing fees">
+    <thead><tr><th>Card and PayPal fees</th><th class="num">Per month</th><th class="num">Per year</th><th class="num">Share of sales</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Today: Worldpay and PayPal</strong><span>Your figure</span></td><td class="num">£6,000</td><td class="num">£72,000</td><td class="num">3.0%</td></tr>
+      <tr><td><strong>On Shopify: Shopify Payments and PayPal</strong><span>Estimate, at the standard rates above</span></td><td class="num" id="f_shop_m">£4,728</td><td class="num" id="f_shop_y">£56,740</td><td class="num" id="f_shop_pct">2.4%</td></tr>
+      <tr class="total"><td>Difference</td><td class="num pos" id="f_diff_m">£1,272 lower</td><td class="num pos" id="f_diff_y">£15,260 lower</td><td class="num"></td></tr>
+    </tbody>
+  </table>
+  <div class="panel" style="margin-top:14px;">
+    <div class="field" style="margin-bottom:0;"><label>Share of sales paid by PayPal <output id="o_pp">20%</output></label><input type="range" id="i_pp" min="0" max="50" step="1" value="20"><small>We do not have your split between Worldpay and PayPal, so this is an assumption. Move it to your real figure.</small></div>
+  </div>
+  <p class="fineprint">Today's figure is the roughly £6,000 a month you shared for Worldpay and PayPal together. The Shopify estimate adds 20% VAT to £2M of sales, because card fees are charged on the VAT-inclusive total. Cards are costed at 1.3% + 25p, with 5% of card sales at the 2.3% international and Amex rate, across 65,000 orders. PayPal is costed at its published 2.9% + 30p. On your average order of about £37 including VAT, 1.3% + 25p works out at about 2% all in. If your £2M already includes VAT, the Shopify figure is lower than shown.</p>
+
+  <h2 class="page-break">3. The business case<span class="rule"></span></h2>
+  <p class="section-intro">Built on the figures you shared in December. Every number can be changed: tick or untick the tools you would keep, type in your agency's figures, and move the sliders. The result at the bottom updates as you go and prints with whatever you set.</p>
+
+  <h3>Platform costs, today and on Shopify</h3>
+  <div class="tablewrap">
+  <table class="pricing costs" id="costs">
+    <thead><tr><th>Supplier</th><th class="num">Today, per month</th><th class="num" style="width:21%">On Shopify, per month</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr class="group"><td colspan="4">Platforms and tools</td></tr>
+      <tr data-cost="1848"><td class="sup"><strong>BigCommerce</strong><span>Platform licence</span></td><td class="num">£1,848</td><td class="shop"><label><input type="checkbox">Keep</label><span class="v">£0</span></td><td class="why">Replaced by Shopify Plus. Contract runs to December 2027.</td></tr>
+      <tr data-cost="2000"><td class="sup"><strong>Storyblok</strong><span>Content system licence</span></td><td class="num">£2,000</td><td class="shop"><label><input type="checkbox">Keep</label><span class="v">£0</span></td><td class="why">Content is edited in Shopify. Contract runs to January 2028.</td></tr>
+      <tr data-cost="1365"><td class="sup"><strong>Ordergroove</strong><span>Subscriptions</span></td><td class="num">£1,365</td><td class="shop"><label><input type="checkbox" checked>Keep</label><span class="v">£1,365</span></td><td class="why">Kept. It connects to Shopify and is contracted to June 2028.</td></tr>
+      <tr data-cost="202"><td class="sup"><strong>Loqate</strong><span>Postcode lookup</span></td><td class="num">£202</td><td class="shop"><label><input type="checkbox">Keep</label><span class="v">£0</span></td><td class="why">Address lookup is built into Shopify Checkout.</td></tr>
+      <tr data-cost="1380"><td class="sup"><strong>Metapack</strong><span>Platform fee and shipping labels</span></td><td class="num">£1,380</td><td class="shop"><label><input type="checkbox" checked>Keep</label><span class="v">£1,380</span></td><td class="why">Kept for now. Contracted to September 2028, to review at migration.</td></tr>
+      <tr data-cost="12"><td class="sup"><strong>Mailgun</strong><span>Email sending</span></td><td class="num">£12</td><td class="shop"><label><input type="checkbox">Keep</label><span class="v">£0</span></td><td class="why">Shopify sends order and account emails.</td></tr>
+      <tr data-cost="8"><td class="sup"><strong>Vimeo</strong><span>Video</span></td><td class="num">£8</td><td class="shop"><label><input type="checkbox" checked>Keep</label><span class="v">£8</span></td><td class="why">Kept.</td></tr>
+      <tr data-cost="190"><td class="sup"><strong>Addingwell</strong><span>Server-side tracking</span></td><td class="num">£190</td><td class="shop"><label><input type="checkbox" checked>Keep</label><span class="v">£190</span></td><td class="why">Kept. Shopify's Meta, Google and TikTok connections also send events server-side, so worth reviewing.</td></tr>
+      <tr data-cost="171"><td class="sup"><strong>Usercentrics</strong><span>Cookie consent</span></td><td class="num">£171</td><td class="shop"><label><input type="checkbox" checked>Keep</label><span class="v">£171</span></td><td class="why">Kept. Shopify includes a cookie banner, so worth reviewing.</td></tr>
+      <tr data-cost="1"><td class="sup"><strong>BigQuery</strong><span>Data warehouse</span></td><td class="num">£1</td><td class="shop"><label><input type="checkbox" checked>Keep</label><span class="v">£1</span></td><td class="why">Kept.</td></tr>
+      <tr class="group"><td colspan="4">Support and hosting</td></tr>
+      <tr data-cost="2625"><td class="sup"><strong>Ridgeway</strong><span>Support and maintenance</span></td><td class="num">£2,625</td><td class="shop"><label><input type="checkbox">Keep</label><span class="v">£0</span></td><td class="why">Replaced by the agency support line below.</td></tr>
+      <tr data-cost="905"><td class="sup"><strong>Ridgeway</strong><span>Hosting, Cloudflare, hosting support and Algolia</span></td><td class="num">£905</td><td class="shop"><label><input type="checkbox">Keep</label><span class="v">£0</span></td><td class="why">Hosting, content delivery and site search are part of Shopify.</td></tr>
+      <tr data-cost="50"><td class="sup"><strong>Ridgeway</strong><span>SSL certificates</span></td><td class="num">£50</td><td class="shop"><label><input type="checkbox">Keep</label><span class="v">£0</span></td><td class="why">Included with Shopify.</td></tr>
+      <tr class="group"><td colspan="4">New on Shopify</td></tr>
+      <tr><td class="sup"><strong>Shopify Plus</strong><span>Platform subscription</span></td><td class="num">£0</td><td class="shop">£1,800</td><td class="why">Section 1.</td></tr>
+      <tr><td class="sup"><strong>Apps and NetSuite connector</strong><span>Shopify apps you do not pay for today</span></td><td class="num">£0</td><td class="shop">£ <input type="number" id="i_apps" min="0" step="50" value="500"></td><td class="why">Placeholder. Confirm with your agency.</td></tr>
+      <tr><td class="sup"><strong>Agency support after launch</strong><span>Retainer or ad hoc help</span></td><td class="num">£0</td><td class="shop">£ <input type="number" id="i_agency" min="0" step="50" value="1250"></td><td class="why">Placeholder. Type your agency's figure, or 0 if the team runs it in-house.</td></tr>
+      <tr class="total"><td>Total per month</td><td class="num">£10,757</td><td class="shop" id="c_tot_m">£6,665</td><td class="why"></td></tr>
+      <tr class="total"><td>Total per year</td><td class="num">£129,084</td><td class="shop" id="c_tot_y">£79,980</td><td class="why" id="c_save">Saving £49,104 a year, 38%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="fineprint">Payment fees are left out on both sides, so this compares platform cost with platform cost. Card fees are compared separately in section 2.</p>
+
+  <div class="model">
+    <div class="panel">
+      <h3>One-off cost of moving</h3>
+      <div class="field"><label>Agency build and migration <output id="o_build">£50,000</output></label><input type="range" id="i_build" min="40000" max="200000" step="5000" value="50000"><small>Placeholder. Replace with your chosen agency's quote, including discovery.</small></div>
+      <div class="field"><label>Card token migration <output id="o_tokens">£18,000</output></label><input type="range" id="i_tokens" min="12000" max="23000" step="500" value="18000"><small>Shopify Professional Services, £12,000 to £23,000.</small></div>
+      <div class="field"><label>Months BigCommerce and Storyblok still run after go-live <output id="o_overlap">4</output></label><input type="range" id="i_overlap" min="0" max="8" step="1" value="4"><small>At £3,848 a month. A September 2027 go-live leaves about four months on both contracts.</small></div>
+    </div>
+    <div class="panel">
+      <h3>Where extra sales come from</h3>
+      <div class="group-title">Your figures today</div>
+      <div class="field"><label>Sessions per month <output id="o_sess">200,000</output></label><input type="range" id="i_sess" min="100000" max="400000" step="10000" value="200000"></div>
+      <div class="field"><label>Conversion rate today <output id="o_cvr">1.00%</output></label><input type="range" id="i_cvr" min="0.5" max="3" step="0.05" value="1"></div>
+      <div class="field"><label>Active subscribers <output id="o_subs">6,000</output></label><input type="range" id="i_subs" min="3000" max="12000" step="100" value="6000"></div>
+      <div class="field"><label>Subscribers lost each month today <output id="o_churn">6.5%</output></label><input type="range" id="i_churn" min="3" max="10" step="0.1" value="6.5"></div>
+      <div class="group-title">What changes on Shopify</div>
+      <div class="field"><label>Lift in conversion rate <output id="o_ucvr">5%: from 1.00% to 1.05%</output></label><input type="range" id="i_ucvr" min="0" max="15" step="0.5" value="5"><small>Shopify's checkout converts 12% better than BigCommerce's on average in Shopify's published study. The starting point here is 5%.</small></div>
+      <div class="field"><label>Lift in average order value <output id="o_uaov">2.5%: from £33.00 to £33.83</output></label><input type="range" id="i_uaov" min="0" max="10" step="0.5" value="2.5"><small>Shop Pay orders are 16% larger on average. Shopify's own modelling counts only 1.5% to 3.5% of that as caused by Shop Pay, and 2.5% is the middle of that range. Cross-selling on the product page, in the basket and in the checkout would add to it. Applied to new orders only, shown here for a one-off order.</small></div>
+      <div class="field"><label>Fewer subscribers lost each month <output id="o_rchurn">5%: from 6.5% to 6.2%</output></label><input type="range" id="i_rchurn" min="0" max="25" step="1" value="5"><small>Your own assumption. There is no Shopify benchmark for this; it depends on the retention work the team can do once changes no longer need a developer.</small></div>
+      <div class="field"><label>Profit kept from each extra £1 of sales <output id="o_margin">40%</output></label><input type="range" id="i_margin" min="20" max="70" step="1" value="40"><small>Placeholder. After product cost, delivery, payment fees and discounts.</small></div>
+    </div>
+  </div>
+
+  <div class="result">
+    <h3>The result, on the settings above</h3>
+    <div class="big">
+      <div class="tile"><div class="l">Platform cost saving</div><div class="v" id="r_save">£49,104</div><div class="s" id="r_save_s">a year, 38% lower than today</div></div>
+      <div class="tile"><div class="l">One-off cost of moving</div><div class="v" id="r_oneoff">£83,392</div><div class="s">build, token migration, contract overlap</div></div>
+      <div class="tile"><div class="l">Months to pay back</div><div class="v" id="r_payback">13</div><div class="s">from go-live</div></div>
+      <div class="tile"><div class="l">Net benefit over 3 years</div><div class="v" id="r_net3">£203,109</div><div class="s">after all one-off costs</div></div>
+    </div>
+    <table class="years">
+      <thead><tr><th>From go-live</th><th>Year 1</th><th>Year 2</th><th>Year 3</th></tr></thead>
+      <tbody>
+        <tr><td>Platform cost saving</td><td id="y_s1">£49,104</td><td id="y_s2">£49,104</td><td id="y_s3">£49,104</td></tr>
+        <tr><td>Extra sales<span class="assume" id="y_assume">Conversion from 1.00% to 1.05%. New orders 2.5% larger. Subscribers lost each month from 6.5% to 6.2%.</span></td><td id="y_r1">£84,497</td><td id="y_r2">£122,820</td><td id="y_r3">£140,655</td></tr>
+        <tr><td>Profit on those extra sales</td><td id="y_c1">£33,799</td><td id="y_c2">£49,128</td><td id="y_c3">£56,262</td></tr>
+        <tr><td>One-off cost of moving</td><td id="y_o1">−£83,392</td><td>£0</td><td>£0</td></tr>
+        <tr class="sum"><td>Running total</td><td id="y_t1">−£489</td><td id="y_t2">£97,743</td><td id="y_t3">£203,109</td></tr>
+      </tbody>
+    </table>
+    <p class="alone"><strong>On cost saving alone,</strong> with no extra sales at all: pays back in <strong id="r_payback0">21 months</strong>, and the net benefit over 3 years is <strong id="r_net30">£63,920</strong>.</p>
+  </div>
+
+  <h3>How this is worked out</h3>
+  <ul class="fine">
+    <li><strong>Platform costs today</strong> are the monthly figures you shared on 9 December: £10,757 of platforms, tools, support and hosting.</li>
+    <li><strong>Payment fees are left out</strong> on both sides, so the comparison is platform cost against platform cost. The card fee estimate in section 2 is separate and is not part of the result above.</li>
+    <li><strong>Extra sales from conversion:</strong> sessions × conversion rate gives about 2,000 new orders a month. The lift is applied to those orders only, never to renewals. About 390 of them start a subscription (6,000 subscribers × 6.5% lost each month, which is what it takes to hold the base level) at £23, and the rest are one-off orders at £33.</li>
+    <li><strong>Extra sales from larger orders:</strong> the lift is applied to new orders only (about £745,000 a year), never to renewals. The 2.5% starting point is the middle of the 1.5% to 3.5% that Shopify uses for the effect of Shop Pay on order value, after allowing for the fact that Shop Pay users tend to spend more anyway. Recommendations on the product page and in the basket, and offers inside the checkout (a Shopify Plus feature), are how the team would add to it. Shopify's published case studies report 10% to 20% from this, but those are individual merchants, so they are not used as the starting point.</li>
+    <li><strong>Extra sales from subscribers:</strong> each month the subscriber base loses a slightly smaller share and gains slightly more new subscribers, so it grows gradually above 6,000. Each extra subscriber is worth 0.57 renewal orders a month at £23 (41,000 renewals a year ÷ 6,000 subscribers). This is why years 2 and 3 are larger than year 1.</li>
+    <li><strong>Not counted:</strong> any difference in payment fees, team time saved, any gain in card approval rate (your 96% on renewals is already good), B2B and international sales. These would add to the result.</li>
+    <li><strong>A note on your figures:</strong> 65,000 orders at £23 and £33 comes to about £1.7M, against the £2M quoted. The model uses orders and order values for the extra sales, which is the cautious choice.</li>
+  </ul>
+
+  <h2 class="page-break">4. Why move: the problems you described, and what changes<span class="rule"></span></h2>
+  <p class="section-intro">Drawn from our previous calls. Each point starts with the situation today, then what is different on Shopify.</p>
+
+  <div class="cards">
+    <div class="card">
+      <h3><span class="num">01</span>Your ecommerce team owns the platform</h3>
+      <p class="pain">Today: applying a 20% off promotion means coordinated changes in Storyblok, BigCommerce and NetSuite.</p>
+      <p>On Shopify your team makes the change itself, the same day, in one admin: discounts, prices, delivery thresholds, banners and landing pages. Campaigns are scheduled in advance. An agency becomes a choice for larger projects, not a requirement for everyday site updates.</p>
+      <p class="tag"><strong>Puts</strong> trading decisions, and how fast they happen, in your team's hands.</p>
+    </div>
+    <div class="card">
+      <h3><span class="num">02</span>A multi-entity set-up for the US, the EU and Vietnam</h3>
+      <p class="pain">Today: you have entities in the US and Vietnam, but neither website takes orders, and the US stopped selling online early last year.</p>
+      <p>Shopify Plus supports a multi-entity set-up: one store selling through several legal entities. Your US entity sells to US customers in dollars and is paid into its own US bank account, and the EU entity can be added the same way once it exists. Your team runs it all from the same catalogue and admin. The Vietnam entity can have its own store under the same agreement, with a local payment provider.</p>
+      <p class="tag"><strong>Shopify Plus only:</strong> multi-entity selling from one store.</p>
+    </div>
+    <div class="card">
+      <h3><span class="num">03</span>One platform, not four systems to keep in step</h3>
+      <p class="pain">Today: a separate front end, content system, commerce platform and hosting, where a change in one can break another.</p>
+      <p>A standard Shopify store has the storefront, content, checkout and hosting in one place, maintained by Shopify. A range of fewer than 20 products does not need a custom-built front end, and without one there is far less to go wrong and far less to pay for.</p>
+      <p class="tag"><strong>Replaces</strong> BigCommerce, Storyblok and the separate hosting and search.</p>
+    </div>
+    <div class="card">
+      <h3><span class="num">04</span>The support budget goes on growth, not upkeep</h3>
+      <p class="pain">Today: the agency retainer is used up on site speed fixes and keeping the set-up running.</p>
+      <p>Shopify looks after hosting, speed, security and upgrades as part of the subscription. Your agency budget then goes on winning and keeping subscribers, not on keeping the site running.</p>
+      <p class="tag"><strong>Included</strong> in the Shopify Plus subscription.</p>
+    </div>
+    <div class="card">
+      <h3><span class="num">05</span>A checkout made for phones and paid social traffic</h3>
+      <p class="pain">Today: 86% of sessions are on a phone, most arrive from paid social, and about 1% buy.</p>
+      <p>Shopify's checkout converts 12% better than BigCommerce's on average in Shopify's published study. Shop Pay lets a returning shopper pay in one tap with saved card and address, and converts up to 50% better than guest checkout. At about 2,000 new orders a month, every 5% lift is around 100 more orders from the same traffic and the same media spend.</p>
+      <p class="tag"><strong>Included</strong> with Shopify Payments.</p>
+    </div>
+    <div class="card">
+      <h3><span class="num">06</span>Apple Pay, Google Pay and Shop Pay that work for subscriptions</h3>
+      <p class="pain">Today: Apple Pay runs through PayPal and cannot be saved for a subscription.</p>
+      <p>On Shopify Payments, Apple Pay, Google Pay, Shop Pay and PayPal all work at checkout for one-off orders and for starting a subscription, from the first day. A new subscriber on a phone can sign up without typing a card number.</p>
+      <p class="tag"><strong>Included</strong> with Shopify Payments, no extra set-up.</p>
+    </div>
+    <div class="card">
+      <h3><span class="num">07</span>6,000 subscribers moved without re-entering card details</h3>
+      <p class="pain">The concern: asking subscribers to enter their payment details again would lose some of them.</p>
+      <p>Shopify Professional Services moves saved cards from Worldpay into Shopify Payments. PayPal subscribers move using their billing agreement IDs, once we have confirmed these can be exported. Card and PayPal are your only subscription payment methods, so no other group needs to act. Ordergroove stays, so subscribers keep the same portal and renewal dates.</p>
+      <p class="tag"><strong>One-off</strong> Professional Services cost, in section 1.</p>
+    </div>
+    <div class="card">
+      <h3><span class="num">08</span>Fewer renewals lost to out-of-date cards</h3>
+      <p class="pain">Today: about 7% of cancellations are made by the system, not chosen by the customer.</p>
+      <p>Shopify Payments works with the card networks to update saved card details automatically when a customer's card is replaced, where the network supports it. Your 96% approval rate on renewals is already good, so the business case does not count any gain from this.</p>
+      <p class="tag"><strong>Included</strong> with Shopify Payments.</p>
+    </div>
+    <div class="card">
+      <h3><span class="num">09</span>Trade ordering that frees up your sales team</h3>
+      <p class="pain">Today: ordering for trade customers was part of the last project and has never gone live.</p>
+      <p>Shopify B2B is part of Plus. Independent health shops and pharmacies log in, see their agreed prices and place and repeat their own orders, on payment terms where agreed. That takes routine orders off your sales team, so their time goes on your largest accounts and national retailers.</p>
+      <p class="tag"><strong>Included</strong> in Shopify Plus.</p>
+    </div>
+    <div class="card">
+      <h3><span class="num">10</span>Products that show up in AI search</h3>
+      <p class="pain">Today: organic traffic has fallen as more people search with AI tools.</p>
+      <p>Shopify makes your catalogue available to AI shopping assistants, so products can be found and bought inside AI chats, and you choose which of those channels to sell in. Pages are served fast and with the product information search engines and AI tools read.</p>
+      <p class="tag"><strong>Included</strong> on all Shopify plans.</p>
+    </div>
+  </div>
+
+  <h3>Sources</h3>
+  <ul class="sources">
+    <li>Shopify Plus pricing, card rates and AI selling: <a href="https://www.shopify.com/uk/pricing">shopify.com/uk/pricing</a>, December 2026</li>
+    <li>Checkout conversion study (Big Three consultancy, April 2023), including the comparison with BigCommerce: <a href="https://www.shopify.com/enterprise/blog/shopify-checkout">shopify.com/enterprise/blog/shopify-checkout</a> and <a href="https://www.shopify.com/enterprise/blog/bigcommerce-alternatives">shopify.com/enterprise/blog/bigcommerce-alternatives</a></li>
+    <li>Order value on Shop Pay (16% higher, 8% more units per order): <a href="https://www.shopify.com/shop-pay">shopify.com/shop-pay</a>. Cross-selling case studies: <a href="https://www.shopify.com/case-studies/rest">shopify.com/case-studies/rest</a> and <a href="https://www.shopify.com/blog/ecommerce-product-recommendation">shopify.com/blog/ecommerce-product-recommendation</a></li>
+    <li>Automatic card updates for subscriptions: <a href="https://help.shopify.com/en/manual/products/purchase-options/subscriptions/considerations">help.shopify.com, subscription considerations</a></li>
+    <li>Address lookup in Shopify Checkout: <a href="https://help.shopify.com/en/manual/checkout-settings/customize-checkout-configurations/checkout-style">help.shopify.com, checkout settings</a></li>
+    <li>Chargeback fees: <a href="https://help.shopify.com/en/manual/payments/chargebacks/chargeback-process">help.shopify.com, chargebacks</a>. PayPal UK fees: <a href="https://www.paypal.com/uk/business/fees">paypal.com/uk/business/fees</a></li>
+    <li>Running costs, sales, sessions and subscriber figures: supplied by Optibac, December 2026.</li>
+  </ul>
+
+  <footer>
+    <div><strong>Alex Stewart</strong> · Senior Account Executive, Shopify · alex.stewart@shopify.com · +44 (0)7825 953 504</div>
+    <div>Prepared with Beatrice Porcescu, Senior Solutions Engineer</div>
+  </footer>
+</div>
+
+<button class="print-btn" onclick="window.print()">Download as PDF</button>
+
+<script>
+(function(){
+  // Optibac figures, December 2026
+  var CFG = { aovSub: 23, aovOne: 33, renewalsPerSubPerMonth: 0.57, plusMonthly: 1800, bcStoryblokMonthly: 3848, feesNowMonthly: 6000, sales: 2000000, orders: 65000, intlShare: 0.05 };
+  var $ = function(id){ return document.getElementById(id); };
+  var gbp = function(n){ return (n < 0 ? "\u2212" : "") + "\u00a3" + Math.round(Math.abs(n)).toLocaleString("en-GB"); };
+  var num = function(id){ var v = parseFloat($(id).value); return isFinite(v) ? v : 0; };
+  var rows = Array.prototype.slice.call(document.querySelectorAll("#costs tr[data-cost]"));
+
+  function calc(){
+    // running costs
+    var techNow = 0, kept = 0;
+    rows.forEach(function(r){
+      var c = +r.getAttribute("data-cost"), on = r.querySelector("input[type=checkbox]").checked;
+      techNow += c; if (on) kept += c;
+      r.querySelector(".v").textContent = gbp(on ? c : 0);
+      r.className = on ? "" : "off";
+    });
+    var apps = num("i_apps"), agency = num("i_agency");
+    var nowM = techNow;
+    var shopM = kept + CFG.plusMonthly + apps + agency;
+    var saving = (nowM - shopM) * 12;
+    // one-off
+    var build = num("i_build"), tokens = num("i_tokens"), overlap = num("i_overlap");
+    var oneOff = build + tokens + overlap * CFG.bcStoryblokMonthly;
+    // upside
+    var sess = num("i_sess"), cvr = num("i_cvr") / 100, subs = num("i_subs"), churn = num("i_churn") / 100;
+    var u = num("i_ucvr") / 100, a = num("i_uaov") / 100, rc = num("i_rchurn") / 100, margin = num("i_margin") / 100;
+    var B = sess * cvr, A = Math.min(subs * churn, B);
+    var A2 = A * (1 + u), c2 = churn * (1 - rc), N = subs, rev = [0, 0, 0];
+    for (var m = 0; m < 36; m++) {
+      var y = Math.floor(m / 12);
+      rev[y] += ((B - A) * CFG.aovOne + A * CFG.aovSub) * ((1 + u) * (1 + a) - 1) + (N - subs) * CFG.renewalsPerSubPerMonth * CFG.aovSub;
+      N = N * (1 - c2) + A2;
+    }
+    var con = rev.map(function(x){ return x * margin; });
+    var cum = -oneOff, payback = null;
+    for (var k = 1; k <= 120; k++) {
+      var yy = Math.min(2, Math.floor((k - 1) / 12));
+      cum += saving / 12 + con[yy] / 12;
+      if (payback === null && cum >= 0) payback = k;
+    }
+    var t1 = saving + con[0] - oneOff, t2 = t1 + saving + con[1], t3 = t2 + saving + con[2];
+    var payback0 = saving > 0 ? Math.ceil(oneOff / (saving / 12)) : null;
+    var net30 = saving * 3 - oneOff;
+    var pct = nowM > 0 ? Math.round(saving / (nowM * 12) * 100) : 0;
+
+    // card fee comparison (section 2). Separate from the platform costs and the result.
+    var pp = num("i_pp") / 100, V = CFG.sales * 1.2;
+    var feeShopY = (1 - pp) * (V * ((1 - CFG.intlShare) * 0.013 + CFG.intlShare * 0.023) + CFG.orders * 0.25) + pp * (V * 0.029 + CFG.orders * 0.30);
+    var feeDiffY = CFG.feesNowMonthly * 12 - feeShopY;
+    var diffText = function(n){ return gbp(Math.abs(n)) + (n >= 0 ? " lower" : " higher"); };
+    $("o_pp").textContent = Math.round(pp * 100) + "%";
+    $("f_shop_m").textContent = gbp(feeShopY / 12); $("f_shop_y").textContent = gbp(feeShopY); $("f_shop_pct").textContent = (feeShopY / V * 100).toFixed(1) + "%";
+    $("f_diff_m").textContent = diffText(feeDiffY / 12); $("f_diff_y").textContent = diffText(feeDiffY);
+    $("f_diff_m").className = $("f_diff_y").className = "num " + (feeDiffY >= 0 ? "pos" : "neg");
+
+    // outputs
+    $("o_build").textContent = gbp(build); $("o_tokens").textContent = gbp(tokens); $("o_overlap").textContent = overlap;
+    $("o_sess").textContent = Math.round(sess).toLocaleString("en-GB"); $("o_cvr").textContent = (cvr * 100).toFixed(2) + "%";
+    $("o_subs").textContent = Math.round(subs).toLocaleString("en-GB"); $("o_churn").textContent = (churn * 100).toFixed(1) + "%";
+    var p2 = function(x){ return (x * 100).toFixed(2) + "%"; }, p1 = function(x){ return (x * 100).toFixed(1) + "%"; };
+    $("o_ucvr").textContent = (u * 100).toFixed(1).replace(/\.0$/, "") + "%: from " + p2(cvr) + " to " + p2(cvr * (1 + u));
+    $("o_rchurn").textContent = Math.round(rc * 100) + "%: from " + p1(churn) + " to " + p1(c2);
+    var aTxt = (a * 100).toFixed(1).replace(/\.0$/, "") + "%";
+    $("o_uaov").textContent = aTxt + ": from \u00a3" + CFG.aovOne.toFixed(2) + " to \u00a3" + (Math.round(Math.round(CFG.aovOne * (1 + a) * 1000) / 10) / 100).toFixed(2);
+    $("y_assume").textContent = "Conversion from " + p2(cvr) + " to " + p2(cvr * (1 + u)) + ". New orders " + aTxt + " larger. Subscribers lost each month from " + p1(churn) + " to " + p1(c2) + "."; $("o_margin").textContent = Math.round(margin * 100) + "%";
+    $("c_tot_m").textContent = gbp(shopM); $("c_tot_y").textContent = gbp(shopM * 12);
+    $("c_save").textContent = saving >= 0 ? "Saving " + gbp(saving) + " a year, " + pct + "%" : "Costs " + gbp(-saving) + " a year more";
+    $("k_shop").textContent = gbp(shopM);
+    $("r_save").textContent = gbp(saving);
+    $("r_save_s").textContent = saving >= 0 ? "a year, " + pct + "% lower than today" : "a year more than today";
+    $("r_oneoff").textContent = gbp(oneOff);
+    $("r_payback").textContent = payback === null ? "Over 120" : payback;
+    $("r_net3").textContent = gbp(t3);
+    $("y_s1").textContent = $("y_s2").textContent = $("y_s3").textContent = gbp(saving);
+    ["1","2","3"].forEach(function(n, i){ $("y_r" + n).textContent = gbp(rev[i]); $("y_c" + n).textContent = gbp(con[i]); });
+    $("y_o1").textContent = gbp(-oneOff);
+    $("y_t1").textContent = gbp(t1); $("y_t2").textContent = gbp(t2); $("y_t3").textContent = gbp(t3);
+    $("r_payback0").textContent = payback0 === null ? "never, on these settings" : payback0 + " months";
+    $("r_net30").textContent = gbp(net30);
+  }
+  Array.prototype.slice.call(document.querySelectorAll("input")).forEach(function(el){ el.addEventListener("input", calc); el.addEventListener("change", calc); });
+  calc();
+})();
+</script>
+</body>
+</html>
